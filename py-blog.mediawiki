@@ -24,3 +24,5 @@ Memory Consumption: Python's memory consumption is relatively high due to the fl
 Mobile Development Limitations: Python is not commonly used for mobile development. Languages like Swift for iOS and Kotlin for Android are preferred due to their better performance and more robust frameworks.
 Security Concerns: Python's dynamic typing and ease of use can sometimes lead to security issues if not managed carefully. For example, input injection and insecure deserialization can pose risks.
 These pros and cons highlight why Python is a popular choice for many applications, while also pointing out areas where it may not be the best fit.
+Security Concerns: Python's dynamic typing and ease of use can sometimes lead to security issues if not managed carefully. For example, input injection and insecure deserialization can pose risks.
+These pros and cons highlight why Python is a popular choice for many applications, while also pointing out areas where it may not be the best fit.
