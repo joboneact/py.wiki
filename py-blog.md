@@ -15,7 +15,7 @@ Python is a versatile and widely-used programming language known for its simplic
 
 
 ### Pros of Python
-Ease of Use and Readabi* lity: Python's syntax is designed to be easy to read and write, which makes it an excellent choice for beginners and experienced developers alike. The clear, concise syntax simplifies and speeds up not only learning Python but building software with it.
+* Ease of Use and Readability: Python's syntax is designed to be easy to read and write, which makes it an excellent choice for beginners and experienced developers alike. The clear, concise syntax simplifies and speeds up not only learning Python but building software with it.
 * Vast Libraries and Frameworks: Python has a large standard library and numerous third-party libraries that provide pre-written code for various tasks, such as web development, data analysis, and machine learning. For instance, Django and Flask are popular frameworks for web development.
 * Community Support: Python has a large and active community of developers who contribute to open-source projects and provide support through online forums and social media groups. This community support is invaluable for troubleshooting and learning.
 * Cross-Platform Compatibility: Python runs on various operating systems, including Windows, Mac, Linux, and Raspberry Pi, making it highly portable.
@@ -23,7 +23,7 @@ Ease of Use and Readabi* lity: Python's syntax is designed to be easy to read an
 
 ### Cons of Python
 
-Performance Limitations: Python*  is an interpreted language, which generally makes it slower than compiled languages like C++ or Java. This can be a drawback for performance-critical applications.
+* Performance Limitations: Python is an interpreted language, which generally makes it slower than compiled languages like C++ or Java. This can be a drawback for performance-critical applications.
 * Global Interpreter Lock (GIL): The GIL can limit the effectiveness of multi-threaded programs, as it allows only one thread to execute at a time. This can be a bottleneck for CPU-bound tasks.
 * Memory Consumption: Python's memory consumption is relatively high due to the flexibility of data types and automatic memory management (garbage collection). This can be a concern for memory-intensive tasks.
 * Mobile Development Limitations: Python is not commonly used for mobile development. Languages like Swift for iOS and Kotlin for Android are preferred due to their better performance and more robust frameworks.
